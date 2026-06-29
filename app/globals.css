@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #eef1ef;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "IBM Plex Sans", "Inter", system-ui, sans-serif;
+  color: #0f2438;
+}
+
+::selection {
+  background: #e2542d;
+  color: #fff;
+}
+
+/* Scrollbar discrète, dans l'esprit "table à dessin" */
+::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #33536d;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Focus clavier visible partout (accessibilité) */
+:focus-visible {
+  outline: 2px solid #e2542d;
+  outline-offset: 2px;
+}
